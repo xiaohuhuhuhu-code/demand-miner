@@ -1,0 +1,24 @@
+{
+  "name": "demand-miner",
+  "version": "1.0.0",
+  "description": "从多个渠道自动采集真实付费需求，匹配你的技能栈，输出可执行的项目清单。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaohuhuhuhu-code/demand-miner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xiaohuhuhuhu-code/demand-miner/issues"
+  },
+  "homepage": "https://github.com/xiaohuhuhuhu-code/demand-miner#readme",
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
