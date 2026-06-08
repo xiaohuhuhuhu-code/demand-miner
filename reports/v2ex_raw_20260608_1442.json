@@ -1,0 +1,425 @@
+[
+  {
+    "id": 1218157,
+    "title": "节奏恢复/时间序列算法求助，达成目标奖金 3K",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1218157",
+    "author": "jojotree",
+    "created": "2026-06-05",
+    "replies": 23,
+    "matched_signals": [
+      "数据",
+      "标注",
+      "训练",
+      "求",
+      "需要",
+      "算法",
+      "检测"
+    ],
+    "content": "## 1. 背景\r\n\r\n  各位老师好，我们在做一个视频周期动作计数问题。具体场景是：根据游泳视频，统计每个泳者在每一段里的划水次数。\r\n\r\n  我们有大量“手部出水”检测框、身体框、泳者方向、泳道、泳者身份等原始数据，并且有次数、每次划手开始结束时间的 Ground Truth ，我们的目标是：\r\n\r\n  > 从大量有噪声的检测框里，筛出真正对应划水动作的证据，并稳定得到正确的划水次数。\r\n\r\n  ## 2. 挑战目标和奖金\r\n\r\n  我们提供原始数据。如果您能提供可复现的方法，在 leave-one-video-out 评估中达到明显提升，我们愿意提供奖金。\r\n\r\n  当前最好的 offline Baseline 大约是：\r\n\r\n  - MAE：3.31\r\n  - 误差不超过 ±1 次的比例：37.6%\r\n  - 误差不超过 ±2 次的比例：58.4%\r\n  - 最大单行误差：15\r\n",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218404,
+    "title": "[深圳] 小公司招一个开发",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218404",
+    "author": "xiao9469",
+    "created": "2026-06-06",
+    "replies": 15,
+    "matched_signals": [
+      "求"
+    ],
+    "content": "朋友是公司人事，公司规模 10 人,公司已经开了七年，老板是香港人\r\n公司核心业务主要是做一些信息流投广\r\n\r\n老板想招一个开发，预算 10k-12k ，年底有 3 个月奖金，目前有，未来不清楚\r\n要求：会 flutter 和 PHP 的前后端开发，实际上老板并不清楚要什么技术，只是想招一个开发，但给的指标是会这两样。具体面试谈，小公司很闲\r\n\r\n公司在南山深大枫信科创中心\r\n有意向的朋友可以发简历： jerry.siu@qq.com",
+    "source": "v2ex"
+  },
+  {
+    "id": 1216798,
+    "title": "[招聘] vibecoder/软件开发人员 - 时薪 $15 美元",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1216798",
+    "author": "alex84852",
+    "created": "2026-05-31",
+    "replies": 12,
+    "matched_signals": [
+      "ai"
+    ],
+    "content": "诚邀各类 AI 专家及爱好者加入。您无需具备开发者背景，但请务必熟悉各类 AI 工具、相关技能、MCP 及 GitHub ，并乐于投入到设计与 coding 工作中。薪资按周结算，通过 USDT 支付。时薪 $15 美元\r\n\r\n您將負責網站/應用程式的開發。\r\n请发送邮件至 acheungmass@gmail.com 与我联系。請留下您的微信 or telegram/discord/team.\r\n\r\n我是美籍华人，抱歉，这篇帖子是经过翻译的。",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218482,
+    "title": "[30-70 万·上海徐汇] AI 全栈/后端大牛招募，年轻团队等你加入！",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218482",
+    "author": "joywho",
+    "created": "2026-06-06",
+    "replies": 10,
+    "matched_signals": [
+      "ai"
+    ],
+    "content": "地点：上海徐汇区\r\n薪资：30-70 万/年（面议）\r\n学历：本科及以上。\r\n经验：2-5 年开发经验，至少 1 年以上 AI 应用或 Agent 开发实战经验。\r\n技术：精通全栈/后端开发，并能深度融合 AI 应用。\r\n年龄：30 岁以下（团队氛围年轻，特别优秀者可适度放宽）。\r\n\r\n投递邮箱： lily.chen@purogent.com",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217290,
+    "title": "请问接外卖代付小程序的私活需要注意什么？",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1217290",
+    "author": "fionasit007",
+    "created": "2026-06-02",
+    "replies": 8,
+    "matched_signals": [
+      "需要"
+    ],
+    "content": "之前没接触过类似的项目，不过我看了下好像这类的项目有很多源码，技术上感觉没什么难度，主要担心几个点：\r\n1 ，这类的项目应该都是和官方搞对抗吧，担心需要不停维护；\r\n2 ，有没有出事的风险，到时候要是被告了会不会被请去喝茶\r\n3 ，收费和开发周期该怎么确认呢，根据自己时薪和项目难度？类似这个小程序大概怎么收费呢",
+    "source": "v2ex"
+  },
+  {
+    "id": 1216702,
+    "title": "有能做逆向的大佬吗",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1216702",
+    "author": "goudanerya",
+    "created": "2026-05-30",
+    "replies": 7,
+    "matched_signals": [
+      "求",
+      "需要"
+    ],
+    "content": "有几个需求，游戏里的，不需要图色",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218623,
+    "title": "Not ACE - 一个 Augment Context Engine 的替代品",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218623",
+    "author": "astolfo",
+    "created": "2026-06-08",
+    "replies": 6,
+    "matched_signals": [
+      "ai"
+    ],
+    "content": "AI 编程工具越来越强，也越来越贵。\r\n\r\nAugment 的定价已经让很多开发者开始重新计算成本。\r\nSuperMemory 的方向是对的，但价格却依然不低。\r\n\r\n所以我们做了 Not ACE 。\r\n\r\nNot ACE 是一个更低成本的 AI 编程记忆层，面向 Coding Agent 工作流：\r\n\r\n- 兼容 SuperMemory API\r\n- 面向 ACE / Augment 风格工作流\r\n- 内置 Memory Graph\r\n- 支持 MCP / SDK\r\n- 限时免费开放\r\n\r\n我们希望 AI memory 不再是一笔高价订阅，而是每个开发者都能接入的基础能力。\r\n\r\n官网：\r\nhttps://not-ace.ame.rip",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217411,
+    "title": "远程有空做私活的来, 对接过 1688, 阿里巴巴, 拼多多接口的来. 跨境电商项目. 一键代发.",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1217411",
+    "author": "Foxalone",
+    "created": "2026-06-02",
+    "replies": 5,
+    "matched_signals": [
+      "求",
+      "需要"
+    ],
+    "content": "需求: 需要一个做过相关业务的人, 熟悉接口. 要对接俄罗斯的 Ozon. 技术栈不限. 欢迎来私.\r\n\r\n联系方式: R2F1ZGlfRm94 (base64)",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218506,
+    "title": "[接单] k8s 各种问题， Linux 各种问题，运维问题解决",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1218506",
+    "author": "a813835866",
+    "created": "2026-06-07",
+    "replies": 4,
+    "matched_signals": [
+      "python",
+      "脚本",
+      "部署"
+    ],
+    "content": "1. K8s 集群的部署调试：从零开始部署集群、调试配置问题、解决常见错误和优化集群性能。\r\n2. 网络联通性调试：精通各种网络插件的配置与调试，包括 Flannel 、Calico 等，确保集群内外网络的畅通与稳定。\r\n3. 常见中间件问题处理，如 mysql 、kafka 、redis 、nginx 等\r\n4. 脚本编写，常用的脚本，shell 、python 、go 均可\r\n5. 运维架构设计、高可用、异地、灾备均可\r\n6. devops 流程设计\r\n\r\nwx: Vl82Njg4ODg2Ng==",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218236,
+    "title": "[深圳]招存储备份运维工程师",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218236",
+    "author": "zzboat0422",
+    "created": "2026-06-05",
+    "replies": 4,
+    "matched_signals": [
+      "求"
+    ],
+    "content": "存储，备份，分布式，都可以投。\r\n要求：年龄小于等于 30 ，不能有平安工作经历，统招本科。\r\n\r\n可发邮箱： zzboat0422@163.com",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218470,
+    "title": "不懂就问，这个价格合理？",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1218470",
+    "author": "Astralume",
+    "created": "2026-06-06",
+    "replies": 3,
+    "matched_signals": [
+      "脚本",
+      "docker",
+      "数据",
+      "部署",
+      "求",
+      "ai"
+    ],
+    "content": "来源是电鸭：\r\n\r\nhttps://eleduck.com/posts/5Bfrzn\r\n\r\n📌 项目概述\r\n为一个 OC （原创角色）社交平台开发后台管理系统，包含管理端前端+后端 API 。移动端前端已有团队在收尾，你负责的是管理后台全套。\r\n🛠 技术栈\r\n后端：Node.js + Express/Koa\r\n数据库：MySQL + Redis\r\n后台前端：Vue3 + Element Plus\r\n部署：Docker + Nginx\r\n接口文档：Swagger\r\n📋 开发内容（ 8 个模块）\r\n综合看板 — 用户统计、对话量、收入等数据概览+趋势图\r\n用户管理 — 用户列表/搜索/封禁/VIP 管理\r\nOC 角色管理 — 角色 CRUD/审核流/标签分类/批量操作\r\n内容审核 — 举报工单/审核队列/AI+人工双层审核/审核日志\r\n通知系统 — 站内信/系统通知/互动提醒/模板管理\r\n商城",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217867,
+    "title": "[急招] 高级 AI 应用架构师（Agent 方向）",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1217867",
+    "author": "avenhen",
+    "created": "2026-06-04",
+    "replies": 3,
+    "matched_signals": [
+      "求",
+      "ai"
+    ],
+    "content": "# 招聘标题\r\n\r\n# AI Agent 架构师（ Multi-Agent / LangGraph / MCP ）\r\n\r\n---\r\n\r\n# 职位描述\r\n\r\n## 岗位职责\r\n\r\n1. 加入效率工程团队，深度参与 AI Agent 产品体系建设，负责企业级智能效率工具的设计、研发与落地，打造下一代 AI 原生生产力平台；\r\n\r\n2. 主导 Context Engineering （上下文工程）与 Multi-Agent 架构设计，构建 Agent Skill 生态、Tool Calling 体系及 Workflow 编排平台，持续扩展 Agent 能力边界；\r\n\r\n3. 负责 AI Agent 系统架构设计与核心模块开发，包括 Prompt Pipeline 、Memory System 、Planning System 、Tool System 等关键能力建设，提升 Agent 智能决策与",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217902,
+    "title": "[上海][外企 / half 远程 / WLB] Xometry(择幂科技) 招聘一名 AI 产品经理， 35~45k",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1217902",
+    "author": "goofansu",
+    "created": "2026-06-04",
+    "replies": 2,
+    "matched_signals": [
+      "python",
+      "数据",
+      "需要",
+      "ai"
+    ],
+    "content": "Responsibilities\r\n● Core responsibility: the rollout & adaptation of Xometry platform features for the APAC branch, Data driven product development.\r\n● Help knowledge sharing between the tech team and business\r\n● Own and analyze product metrics, discuss opportunities, processes, workflows and software usage with stakeholders, help the team to better\r\nunderstand the requirements of Chinese stakehol",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217896,
+    "title": "[上海/北京]招聘 Agent 产品经理 / Agent 开发工程师",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1217896",
+    "author": "Gowther",
+    "created": "2026-06-04",
+    "replies": 2,
+    "matched_signals": [
+      "python",
+      "脚本",
+      "数据",
+      "求",
+      "需要",
+      "ai",
+      "识别"
+    ],
+    "content": "# Agent 产品经理 / Agent 开发工程师\r\n\r\n全职 · 北京 / 上海 \r\n\r\n---\r\n\r\n## 关于我们\r\n\r\n我们在为大型企业搭建 Agent 生态——不是做一两个孤立的智能体，而是把一整套可治理、可复用、可持续演进的智能体能力体系，在企业内部从 0 长出来。\r\n\r\n我们聚焦企业内部最有价值的场景：\r\n\r\n- 智能问数与数据分析\r\n\r\n- 业务指标诊断与异常归因\r\n\r\n- 智能报告生成与业务洞察\r\n\r\n- 跨系统任务自动化与业务流重构\r\n\r\n  我们紧跟最前沿的 Agent 生态——Skills 、插件市场、MCP 、多智能体协作、企业级 Agent Registry——并把它们真正落到企业生产环境里。团队正在扩张，寻找 Agent 产品经理与 Agent 开发工程师各若干名。\r\n\r\n## 我们怎么工作\r\n\r\n我们是一支 AI-native 团队，日常用最前沿的 AI ",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217892,
+    "title": "[急招][20-40K 14 薪 地点上海] 高级 AI 应用架构师（Agent 方向）",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1217892",
+    "author": "avenhen",
+    "created": "2026-06-04",
+    "replies": 1,
+    "matched_signals": [
+      "求",
+      "ai"
+    ],
+    "content": "## 公司信息\r\n- 公司名称：塔斯汀\r\n- 工作地点：上海\r\n- 办公模式：现场办公（暂不支持远程）\r\n---\r\n\r\n## 职位介绍\r\n\r\n我们正在建设企业级 AI Agent 平台，致力于打造下一代 AI 原生生产力工具，推动 AI 能力在真实业务场景中的规模化落地。\r\n\r\n如果你对 AI Agent 、Multi-Agent 、LangGraph 、MCP 、Workflow 编排、Agent 平台建设等方向充满热情，并希望参与前沿 AI 产品从 0 到 1 的建设，欢迎加入我们。\r\n\r\n---\r\n\r\n## 岗位职责\r\n\r\n- 深度参与 AI Agent 产品体系建设，负责企业级智能效率工具的设计、研发与落地；\r\n- 主导 Context Engineering （上下文工程）与 Multi-Agent 架构设计，构建 Agent Skill 生态、Tool Calling 体系及 ",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217748,
+    "title": "xone 全栈接单",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1217748",
+    "author": "xone2023",
+    "created": "2026-06-04",
+    "replies": 0,
+    "matched_signals": [
+      "脚本",
+      "数据",
+      "部署",
+      "求",
+      "报价",
+      "ai",
+      "检测"
+    ],
+    "content": "# xone 开发工作室\r\n\r\n我是 xone ，2016 年入行写代码，2022 年创立了自己的开发工作室。\r\n\r\n这些年接过不少项目，也见过不少甲方踩坑——个人开发者做到一半失联的、外包公司交付质量跟报价完全不对等的、拿到源码发现根本没法二次开发的。我自己做外包之前也在公司里当过甲方，这些弯路我理解。\r\n\r\n工作室现在有几位固定的合作开发者，都是全栈方向，各有专攻。我本人负责项目整体把控，从需求梳理到架构设计到最终交付全程参与，不是那种接了单转手外包的模式。\r\n\r\n更多案例和技术分享请访问 [轻梦起航]( https://www.xonework.com/)\r\n\r\n---\r\n\r\n## 项目经验\r\n\r\n以下为部分项目方向，包括但不限于：\r\n\r\n- **医疗 · 电子病历系统**：结构化病历书写 + 50+ 临床模板 + 三级签名审核 + 自动质控，Vue 3 + Spring Boot ",
+    "source": "v2ex"
+  },
+  {
+    "id": 1217166,
+    "title": "[招聘] 游戏 UI 设计(短期兼职）",
+    "node": "outsourcing",
+    "url": "https://www.v2ex.com/t/1217166",
+    "author": "bluelmh",
+    "created": "2026-06-02",
+    "replies": 0,
+    "matched_signals": [
+      "兼职",
+      "求",
+      "需要",
+      "视觉"
+    ],
+    "content": " [招聘] 游戏 UI 设计(短期兼职）\r\n\r\n项目简介\r\n有一个小游戏项目需要一位游戏 UI 设计师,负责界面视觉设计和素材产出。周期短、工作量轻、时间灵活,适合想接短单的同学。配合顺畅可转长期合作。\r\n\r\n工作内容\r\n\r\n游戏界面 UI 设计:主菜单、弹窗、背包、设置、HUD 等界面的视觉稿\r\n设计 UI 元素:图标、按钮、面板、边框、进度条等,保持整体风格统一\r\n按规范切图导出素材(透明 PNG 、九宫拉伸、图集),交付给程序使用\r\n与策划 / 程序对接,根据需求和反馈迭代修改\r\n\r\n加分项(优先考虑)\r\n\r\n会做简单的游戏动画(帧动画、Spine / DragonBones 出动效)\r\n能做基础特效(UI 转场、按钮反馈、粒子等)\r\n熟悉 Cocos 引擎的素材规范(切图尺寸、命名、图集打包)\r\n\r\n时间与周期\r\n\r\n短期兼职,整体周期 1 个月以内\r\n每天工作量不超过 3 小时,",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218407,
+    "title": "招聘 深圳 OR 远程 [产品经理]",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218407",
+    "author": "qwer11",
+    "created": "2026-06-06",
+    "replies": 0,
+    "matched_signals": [
+      "求",
+      "ai"
+    ],
+    "content": "职位描述：\r\n我们正在寻找一位经验丰富的产品经理，负责我们海外支付平台（ LPM ）的核心功能规划与日常业务迭代。\r\n主要职责：\r\n产品全生命周期： 负责从需求调研、PRD 文档输出到研发落地、上线运营的完整闭环。\r\n后台系统设计： 主导管理后台及商户端功能，包括订单流转、审核机制及销售统计看板。\r\n业务逻辑优化： 梳理复杂的佣金结算与分润规则，确保系统业务逻辑清晰、准确。\r\n团队协作枢纽： 作为业务与研发之间的核心桥梁，协调资源，解决开发过程中的堵点，确保项目按时交付。\r\n任职要求：\r\n工作经验：5 年以上产品经理工作经验，有独立负责复杂后台或管理系统项目的成功案例。\r\n逻辑与文档： 具备深厚的文档功底，能将复杂的业务需求清晰地转化为 PRD 和原型图。\r\n沟通协调： 具备成熟的跨部门协作能力，能有效管理开发团队预期，推动项目稳步落地。\r\n远程协同： 适应远程办公模式，有良好的自我管理意",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218276,
+    "title": "招聘（Web3/AI+DEX）：\r\n全端前端工程师（Flutter + React），远程办公",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218276",
+    "author": "justinX",
+    "created": "2026-06-05",
+    "replies": 0,
+    "matched_signals": [
+      "求",
+      "需要",
+      "ai"
+    ],
+    "content": "全端前端工程师（ Flutter + React ）\r\n\r\n岗位职责\r\n使用 Flutter 开发高性能 iOS/Android 应用，实现交易类 UI/UX ，对接后端 API 、实时行情及区块链智能合约读写\r\n使用 React 构建轻量级 Web 前端，尽可能复用移动端设计逻辑与产品、后端团队协作快速迭代，保障性能、稳定性和安全性\r\n\r\n任职要求\r\n扎实的移动端开发经验，Flutter 为必须强项，需要 CEX/DEX 从业背景\r\n全日制本科计算机相关专业，2/7 年以上 Flutter 经验，能独立交付生产级应用\r\n能使用 React 开发 Web 前端\r\n熟悉 REST API 与 WebSocket\r\n\r\n加分项：\r\n有智能合约交互经验，交易/金融类应用经验，动画与交互优化，移动+Web 统一设计体系工作主动，执行力强。\r\n\r\n\r\n\r\n请携带简历咨询，谢谢；\r\nTG：@jtx_2",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218012,
+    "title": "内推，软件开发、AI 算法",
+    "node": "jobs",
+    "url": "https://www.v2ex.com/t/1218012",
+    "author": "glhfwp",
+    "created": "2026-06-04",
+    "replies": 0,
+    "matched_signals": [
+      "python",
+      "数据",
+      "求",
+      "cv",
+      "ai",
+      "算法"
+    ],
+    "content": "公司：电子行业，制造业，规模还比较大，一年收入百亿+，\r\n薪资：我觉得还行，具体看部门岗位和职级，我是内推我真不知道具体薪资，\r\n强度：双休，日常看情况加班 0~2h ，不同部门岗位不一样，\r\n要求: 本科+，应届和社招都行，人务实一些，要能做事的，\r\n\r\n\r\n南京,算法\r\nC,matlab,\r\n音频算法，端侧语音算法，信号处理，\r\n\r\n\r\n东莞, 软件+算法\r\nC#,java\r\n会软件开发+算法\r\n\r\n\r\n北京/上海, 算法\r\n数据分析, 机器学习, cv, nlp, LLM, agent\r\n能力面广一点，有工业背景最好\r\n\r\n\r\n青岛,软件开发\r\nc,c++,c#,java,python\r\n要电路方面的知识\r\n\r\n\r\n注：\r\n我是内推，岗位太多，具体细节我也没办法弄得特别清楚，有兴趣的可以发简历。\r\n还有一些非 IT 的岗位，供应链/生产/工艺/硬件研发/项目经理/部门负责人 之类的，",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218750,
+    "title": "Nodes to Nanoseconds 是一个以性能优化和高扩展性为主题的 newsletter",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218750",
+    "author": "iandyh",
+    "created": "2026-06-08",
+    "replies": 0,
+    "matched_signals": [
+      "python",
+      "ai"
+    ],
+    "content": "我创立了一个以性能优化、高扩展性为主题的 newsletter ，每周我会在这些领域精选 6-7 篇文章进行阅读。每次阅读后我会把文章里的精华部分摘选出来做总结，很多时候我也会提供扩展阅读的链接，最新的一期： https://open.substack.com/pub/nodestonanoseconds/p/issue-3?r=884k8l&utm_campaign=post-expanded-share&utm_medium=web\r\n\r\n通过这个 newsletter ，我希望能：\r\n\r\n- 在 AI 时代，一起持续学习。学习也有复利的力量\r\n- 对高性能高扩展性有兴趣的朋友们可以看到业界在做什么\r\n- 回馈一直在写作的组织和个人，尤其是还在写 blog 的工程师们\r\n\r\nNewsletter 是用英文写作，但是也会引用中文世界里的文章。在当下，语言对于技术类阅读应该已经不是一个障碍",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218742,
+    "title": "分享自己 vibe 写的代理负载均衡工具 proxylb",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218742",
+    "author": "chandler0149",
+    "created": "2026-06-08",
+    "replies": 0,
+    "matched_signals": [
+      "ai"
+    ],
+    "content": "### 自己提供思路，vibe 了一个代理负载均衡工具\r\n\r\n* https://github.com/chandler0149/proxylb \r\n* 支持 socks5/shadowsocks over tcp/unix domain socket inbound/outbound ，不支持 udp\r\n* 支持后端健康检查，后端组成策略组，策略组支持 failover, least connection, urltest 策略，但是不支持策略组嵌套，顶层选路逻辑目前只支持 failover\r\n* 支持 enable/disable 单独的后端\r\n* 支持后端连接池，适合跟 backend tcp 握手延迟较高的场景\r\n* worker 线程完全无锁\r\n* 有个简陋的 webui\r\n* 我个人仓库下面 fork 了 singbox 和 hysteria, 站在巨人的肩膀上支持了 domi",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218714,
+    "title": "VirtScope·云镜 - 跨虚拟化与容器平台的统一资源检索工具",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218714",
+    "author": "google2023",
+    "created": "2026-06-08",
+    "replies": 0,
+    "matched_signals": [
+      "python",
+      "脚本",
+      "docker",
+      "数据",
+      "部署",
+      "求",
+      "需要",
+      "识别"
+    ],
+    "content": "VirtScope · 云镜\r\nhttps://github.com/whenevering/virtscope\r\n\r\n跨虚拟化与容器平台的统一资源检索工具。\r\n\r\n在同一个 Web 界面中，按名称 / 网络 / IP 等关键字，对多套虚拟化和容器平台做聚合检索，免去登录每个控制台逐个翻找。\r\n\r\n为什么需要 VirtScope\r\n-----------------------\r\n异构基础设施的时代\r\n现代企业的基础设施，很少甘愿栖身于单一的虚拟化平台。VMware vSphere 守护着生产核心，KVM 与 Proxmox 服务于成本敏感的负载，Docker 和 Kubernetes 编排着云原生的脉搏。每一座平台都是一个独立的宇宙——自己的控制台，自己的命名逻辑，自己观察世界的方式。[/quote]\r\n\r\n万草寻针\r\n即便架构团队在设计之初便精心梳理业务需求，即便资源命名严格遵循规范，",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218695,
+    "title": "[Bookmark Nav]将浏览器书签变为网址导航| Vibe Coding",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218695",
+    "author": "moonhou",
+    "created": "2026-06-08",
+    "replies": 0,
+    "matched_signals": [
+      "数据",
+      "求",
+      "需要",
+      "ai"
+    ],
+    "content": "# Bookmark Nav\r\n\r\n浏览器书签导航页扩展。它会覆盖浏览器新标签页，把 Chrome / Edge 书签转换成一个可搜索、可分组、可管理的网址导航页。\r\n\r\n[github]( https://github.com/h-yw/bookmark-nav)    \r\n\r\n[release]( https://github.com/h-yw/bookmark-nav/releases)\r\n\r\n\r\n## 功能亮点\r\n\r\n- 新标签页导航：打开新标签页即可浏览所有浏览器书签。\r\n- 文件夹侧边栏：按浏览器书签文件夹展示，支持当前文件夹或包含子文件夹两种范围。\r\n- 书签卡片：favicon 、标题、域名和文件夹路径清晰展示，支持舒适/紧凑密度。\r\n- 书签管理：单个书签支持复制链接、编辑、移动、删除；多选后支持批量复制、批量移动和批量删除。\r\n- 搜索增强：按标题、域名、URL 、文件",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218660,
+    "title": "📌用纯前端+Cloudflare D1 数据库（Vibe Coding），重构了一个免费的盖洛普优势识别器在线测评系统",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218660",
+    "author": "JeffreyRSmith",
+    "created": "2026-06-08",
+    "replies": 0,
+    "matched_signals": [
+      "数据",
+      "ai",
+      "视觉",
+      "识别"
+    ],
+    "content": "之前一直想测一下自己的 CliftonStrengths （盖洛普 34 项优势特质），但官方测试费用昂贵且国内网络不佳。于是在某宝买过 Excel 版本的，体验一般。于是我基于《盖洛普优势识别器 2.0 》的题库，全新开发并重构了一个纯净、免费的在线测试系统！\r\n\r\n✨ 特色：\r\n\r\n- 100% 隐私安全：计算全在本地浏览器完成，绝不偷窥您的任何测评隐私。\r\n\r\n- 极致秒开：去除了所有笨重的第三方 SDK 依赖，国内网络毫秒级无感加载。\r\n\r\n- 数据图谱可视化：测试结束立刻在本地渲染出四大优势领域及 Top 34 才干的完整排序，质感拉满。\r\n\r\n- 可选云端同步（可选项）：支持注册登录，做题进度及报告可跨设备自动同步（支持自定义用户名极速登录，免去邮箱验证）。\r\n\r\n- AI 优势教练解读：一键生成 AI 深度定制的报告解读，并支持直接复制提示词自行解读。（如 DeepSeek,",
+    "source": "v2ex"
+  },
+  {
+    "id": 1218582,
+    "title": "搞了两个小众的工具站，免费部署在了 Cloudflare Pages",
+    "node": "create",
+    "url": "https://www.v2ex.com/t/1218582",
+    "author": "eastvipcn",
+    "created": "2026-06-07",
+    "replies": 0,
+    "matched_signals": [
+      "部署",
+      "求",
+      "cv"
+    ],
+    "content": "Cloudflare 确实不错，自己很多域名都是在 Cloudflare 注册的，之前其他地方注册的域名也陆续转移到了 Cloudflare ，特别是免费的域名证书服务很方便，还有其他很多免费功能。\r\n\r\nCloudflare Pages 之前尝试过简单的静态文件比如 html+css+js 那种，这次算是把相对完整的前端站部署到了 Cloudflare Pages 。\r\n\r\n打包 zip 包，上传、部署、解析，整个过程非常丝滑，访问速度也可以。\r\n\r\n这次的两个站，说实话一方面烂大街，一方面需求比较小众。\r\n\r\n比如，苹果的 heic 和 livp 格式图片，现在支持非常普遍。OFD 文件一般也只是发票啥的，桌面端主流办公软件也都支持。\r\n\r\n纯粹是不想浪费域名，实现起来简单，部署也免费，就当是文科生练手了。特别是 OFD 那个，用了个相对克制的简约样式。\r\n\r\n下一步，把其他的站也部署",
+    "source": "v2ex"
+  }
+]
